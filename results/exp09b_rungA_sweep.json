@@ -1,0 +1,12 @@
+{
+  "capacity": 0.8343093141033608,
+  "support": {
+    "filled_cells": 83,
+    "total_cells": 252,
+    "prior_fraction": 0.11229946524064172,
+    "n_samples": 996
+  },
+  "n_transitions": 996,
+  "reference_capacity": 0.83,
+  "within_band": true
+}
