@@ -1,0 +1,19 @@
+[package]
+name = "transition-channel"
+version = "0.1.0"
+edition = "2021"
+description = "End-to-end verification harness: ksim + ba-capacity + branch-rct composed to reproduce the relam transition-channel results in pure Rust."
+license = "MIT"
+repository = "https://github.com/SuperInstance/transition-channel"
+publish = false
+
+[dependencies]
+ksim = { git = "https://github.com/SuperInstance/ksim", tag = "v0.1.0" }
+ba-capacity = { git = "https://github.com/SuperInstance/ba-capacity", tag = "v0.1.0" }
+branch-rct = { git = "https://github.com/SuperInstance/branch-rct", tag = "v0.1.0" }
+num-complex = "0.4"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dev-dependencies]
+# experiments run as ignored tests; CI runs them with -- --ignored
