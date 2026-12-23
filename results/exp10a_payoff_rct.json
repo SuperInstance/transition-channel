@@ -1,0 +1,25 @@
+{
+  "or_mh": 0.0,
+  "fisher_p": 0.21050688976377604,
+  "decision_value_bits": null,
+  "n_epochs": 128,
+  "successes": 2,
+  "bit_census": [
+    69,
+    59
+  ],
+  "tables": [
+    [
+      "(4,1)",
+      {
+        "a": 0,
+        "b": 69,
+        "c": 2,
+        "d": 57
+      }
+    ]
+  ],
+  "direction_matches_reference": true,
+  "nominal_dwell_t": 400.0,
+  "effective_dwell_t": 40.0
+}
